@@ -321,6 +321,14 @@
       .live::before { animation: none; }
       * { transition-duration: .01ms !important; }
     }
+
+    /* ── Veille switch (logos instead of names) ── */
+    .switch { display: inline-flex; align-items: center; }
+    .switch img { height: 20px; width: auto; display: block; opacity: .85; transition: opacity .3s, transform .4s var(--ease); }
+    .switch:hover img { opacity: 1; transform: translateY(-1px); }
+    .nav-links a.switch::after { display: none; }
+    footer .switch img { height: 16px; opacity: .7; }
+    :root[data-theme="light"] footer .switch img { filter: invert(1); }
   </style>
 </head>
 <body>
@@ -332,6 +340,7 @@
       <a href="#direct">En direct</a>
       <a href="#ia">IA</a>
       <a href="#sources" class="hide-sm">Sources</a>
+      <a href="veille-palantir.html" class="switch" aria-label="Veille Palantir" title="Veille Palantir"><img src="img/palantir-logo.webp" width="317" height="400" alt="Palantir" /></a>
       <a href="index.html">Portfolio</a>
     </div>
   </nav>
@@ -583,6 +592,7 @@
   <footer>
     <div>© 2026 Samuel Gomes</div>
     <div>Veille technologique C6</div>
+    <a href="veille-palantir.html" class="switch" aria-label="Veille Palantir" title="Veille Palantir"><img src="img/palantir-logo.webp" width="317" height="400" alt="Palantir" /></a>
     <a href="index.html">Retour au portfolio</a>
     <button type="button" class="theme-toggle" id="theme-toggle"></button>
   </footer>

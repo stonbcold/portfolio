@@ -18,7 +18,7 @@ export const PROJECTS = [
     image: chessImg, // card image (replaces the SVG visual)
     short: "Moteur d'échecs CNN",
     desc: "Réseau de neurones convolutionnel entraîné sur mes parties Chess.com, avec self-play loop et correction Stockfish. Interface Flask, pipeline PyTorch complet.",
-    meta: "PyTorch · Flask · Stockfish",
+    meta: "PyTorch, Flask, Stockfish",
     tags: ["PyTorch", "Flask", "Stockfish"],
     live: true,
     gradient: "linear-gradient(135deg,#f0ebe2,#e7ddcf)",
@@ -48,7 +48,7 @@ export const PROJECTS = [
     title: "Chatbot conversationnel",
     short: "Chatbot conversationnel",
     desc: "Chatbot qui répond à partir d'une bibliothèque de réponses prédéfinies : il repère les mots-clés du message et choisit la réponse adaptée. Bibliothèque de réponses et historique de session stockés en JSON.",
-    meta: "Python · JSON",
+    meta: "Python, JSON",
     tags: ["Python", "JSON", "Réponses prédéfinies"],
     live: false,
     gradient: "linear-gradient(135deg,#ece8f0,#e0dcec)",
@@ -83,8 +83,8 @@ export const PROJECTS = [
     image: nnVizImg, // card image (replaces the SVG visual)
     animated: true, // animated webp: rendered as a live texture
     short: "Réseau de neurones",
-    desc: "Implémentation d'architectures neuronales sans framework — forward, backprop, descente de gradient — pour comprendre le deep learning de l'intérieur.",
-    meta: "Python · NumPy · Deep Learning",
+    desc: "Implémentation d'architectures neuronales sans framework (forward, backprop, descente de gradient) pour comprendre le deep learning de l'intérieur.",
+    meta: "Python, NumPy, Deep Learning",
     tags: ["Python", "NumPy", "Deep Learning"],
     live: false,
     gradient: "linear-gradient(135deg,#f0ebe2,#e6ded2)",
@@ -114,7 +114,7 @@ export const PROJECTS = [
     image: javaGameImg, // card image (replaces the SVG visual)
     short: "Mini-jeu Java",
     desc: "Développement d'un jeu en Java pour expérimenter la POO, la gestion d'événements et le rendu graphique avec Swing.",
-    meta: "Java · POO · Game Dev",
+    meta: "Java, POO, Game Dev",
     tags: ["Java", "POO", "Game Dev"],
     live: false,
     gradient: "linear-gradient(135deg,#efe9e0,#e4dccd)",
@@ -174,7 +174,7 @@ export const SKILLS = [
 // ====== PATH ======
 export const PATH = [
   {
-    date: "2022 — 2023",
+    date: "2022 - 2023",
     title: "Stage en entreprise",
     place: "Rent A Car",
     desc: "Stage technique : réparation et remise à neuf du parc informatique, et support aux utilisateurs, sur place comme à distance.",
@@ -187,7 +187,7 @@ export const PATH = [
     tools: ["Windows", "iOS", "Diagnostic matériel", "Imprimantes", "Assistance à distance"],
   },
   {
-    date: "Mars 2024 — Juillet 2024",
+    date: "Mars 2024 - Juillet 2024",
     title: "Développeur WordPress",
     place: "ILT Informatique",
     desc: "Amélioration du site internet de l'agence sous WordPress : mises à jour, ajustements de contenu et de mise en page, pour un site plus clair et plus efficace.",
@@ -200,9 +200,9 @@ export const PATH = [
     tools: ["WordPress"],
   },
   {
-    date: "2024 — 2025",
+    date: "2024 - 2025",
     title: "Développement de site internet",
-    place: "Stage — Academy Mathématique",
+    place: "Stage chez Academy Mathématique",
     desc: "Création d'un site internet pour une entreprise solo, gérée de bout en bout en autonomie, de la conception à la mise en ligne.",
     missions: [
       "Recueil des besoins du client",
@@ -215,14 +215,14 @@ export const PATH = [
   {
     date: "En continu",
     title: "Veille & certifications",
-    place: "Google Cloud · Anthropic Academy",
+    place: "Google Cloud, Anthropic Academy",
     desc: "Certifications Google Cloud en IA générative et MLOps, parcours Anthropic Academy, étude active des architectures neuronales modernes.",
   },
   {
-    date: "2024 — Aujourd'hui",
+    date: "2024 - Aujourd'hui",
     title: "Développeur Junior",
     place: "Projets personnels & exploration",
-    desc: "Développement de plusieurs projets — chatbot, réseau neuronal, moteur d'échecs CNN, jeu UE5 — pour consolider mes compétences en backend, full-stack et IA.",
+    desc: "Développement de plusieurs projets (chatbot, réseau neuronal, moteur d'échecs CNN, jeu UE5) pour consolider mes compétences en backend, full-stack et IA.",
     missions: [
       "Chatbot basé sur une bibliothèque de réponses prédéfinies en JSON",
       "Réseau de neurones codé from scratch",

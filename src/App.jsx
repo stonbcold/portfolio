@@ -362,7 +362,7 @@ export default function App() {
               >
                 Discutons
                 <br />
-                d'un projet<span className="arrow">↗</span>
+                d'un projet
               </a>
             </div>
             <p className="contact-sub">
@@ -371,7 +371,7 @@ export default function App() {
             </p>
             <div style={{ marginTop: 40 }}>
               <StarBorder as="a" href={`mailto:${LINKS.email}`} speed="6s">
-                M'écrire un message ↗
+                M'écrire un message
               </StarBorder>
             </div>
             <div className="contact-row">
@@ -389,7 +389,7 @@ export default function App() {
                 </a>
               </div>
               <div className="contact-links">
-                <a href="#top">Retour en haut ↑</a>
+                <a href="#top">Retour en haut</a>
               </div>
             </div>
           </div>
@@ -490,7 +490,7 @@ const projectImage = (p) => {
   );
   const vb = (renderToStaticMarkup(p.visual).match(/viewBox="([^"]+)"/) || [])[1] || "0 0 80 80";
   const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
-  const tags = esc(p.tags.join("  ·  ").toUpperCase());
+  const tags = esc(p.tags.join(", ").toUpperCase());
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1] || colors[0]}"/>
@@ -678,7 +678,7 @@ function Work({ dark }) {
             </div>
             {p.link && (
               <a href={p.link} target="_blank" rel="noopener noreferrer" className="work-detail-link">
-                Voir le projet ↗
+                Voir le projet
               </a>
             )}
           </div>
